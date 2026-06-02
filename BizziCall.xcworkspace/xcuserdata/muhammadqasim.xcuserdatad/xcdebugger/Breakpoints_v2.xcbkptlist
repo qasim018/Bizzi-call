@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "EBD0B352-A384-4816-B4DD-20A81DFC2872"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AE478853-2AA8-4E18-B1E7-B212A6C4CB91"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Home/Drawer/DrawerTVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "170"
+            endingLineNumber = "170"
+            landmarkName = "switchTapped(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "AE478853-2AA8-4E18-B1E7-B212A6C4CB91 - a6828390f54b50c5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "BizziCall.DrawerTVC.tableView(_: __C.UITableView, heightForRowAt: Foundation.IndexPath) -&gt; CoreGraphics.CGFloat"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Home/Drawer/DrawerTVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "171"
+                  endingLineNumber = "171">
+               </Location>
+               <Location
+                  uuid = "AE478853-2AA8-4E18-B1E7-B212A6C4CB91 - adb1f0f60aeeb227"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "BizziCall.DrawerTVC.switchTapped(Any) -&gt; ()"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Home/Drawer/DrawerTVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "170"
+                  endingLineNumber = "170">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "11F78CE4-FF90-49CF-A1D3-5E5F21E1DD22"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Delegate/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "235"
+            endingLineNumber = "235"
+            landmarkName = "AppDelegate"
+            landmarkType = "3">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "1637A2C0-49BA-4C2A-9542-97E0E2218D77"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Delegate/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "245"
+            endingLineNumber = "245"
+            landmarkName = "AppDelegate"
+            landmarkType = "3">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "6EDEA1A4-F0BD-4338-BAE3-42AEE224E271"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Authentication/SignupVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "47"
+            endingLineNumber = "47"
+            landmarkName = "btnSignUpTapped(sender:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "6EDEA1A4-F0BD-4338-BAE3-42AEE224E271 - 92ecd99b0911cadc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.String&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in BizziCall.SignupVC.btnSignUpTapped(sender: __C.UIButton) -&gt; ()"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Authentication/SignupVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47">
+               </Location>
+               <Location
+                  uuid = "6EDEA1A4-F0BD-4338-BAE3-42AEE224E271 - 92ecd99b0911cadc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Swift.String&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in BizziCall.SignupVC.btnSignUpTapped(sender: __C.UIButton) -&gt; ()"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Authentication/SignupVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "32690BFD-FC7F-47F4-9F21-C317B0517A5F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Home/SetStatus/StatusVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "332"
+            endingLineNumber = "332"
+            landmarkName = "okPressedOnDone()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "32690BFD-FC7F-47F4-9F21-C317B0517A5F - 8cd4b564ab83c88"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "BizziCall.StatusVC.okPressedOnDone() -&gt; ()"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Home/SetStatus/StatusVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "332"
+                  endingLineNumber = "332">
+               </Location>
+               <Location
+                  uuid = "32690BFD-FC7F-47F4-9F21-C317B0517A5F - 8cd4b564ab83c88"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "BizziCall.StatusVC.okPressedOnDone() -&gt; ()"
+                  moduleName = "BizziCall"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/muhammadqasim/Desktop/mBizz%20/mBizzi_IOS/BizziCall/Home/SetStatus/StatusVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "332"
+                  endingLineNumber = "332">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C9F06543-B106-4464-8618-71F26D133ABC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "BizziCall/Home/Other/ExtendTimeVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "170"
+            endingLineNumber = "170"
+            landmarkName = "alertUpdatedTime(time:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
